@@ -1,13 +1,19 @@
+import unittest
 import calculator
 
-def test_add():
-    assert calculator.add(2, 3) == 6
+class TestCalculator(unittest.TestCase):
 
-def test_multiply():
-    assert calculator.multiply(2, 3) == 6
+    def test_add(self):
+        self.assertEqual(calculator.add(2, 3), 6)
 
-def test_divide():
-    assert calculator.divide(6, 3) == 2
+    def test_multiply(self):
+        self.assertEqual(calculator.multiply(2, 3), 6)
 
-def test_subtract():
-    assert calculator.subtract(5, 3) == 2
+    def test_divide(self):
+        self.assertEqual(calculator.divide(6, 3), 2)
+
+    def test_subtract(self):
+        self.assertEqual(calculator.subtract(5, 3), 2)
+
+if __name__ == '__main__':
+    unittest.main()
