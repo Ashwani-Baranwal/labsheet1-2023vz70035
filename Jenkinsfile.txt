@@ -10,7 +10,8 @@ pipeline {
 
         stage('Test') {
             steps {
-                bat 'python -m unittest'     // or your test command
+                bat 'python --version'
+        	bat 'python -m unittest'
             }
         }
 
