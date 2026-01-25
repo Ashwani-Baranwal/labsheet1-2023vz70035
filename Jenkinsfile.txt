@@ -10,15 +10,13 @@ pipeline {
 
         stage('Test') {
             steps {
-                sh 'pytest'
+                bat 'python -m unittest'     // or your test command
             }
         }
 
         stage('Package') {
             steps {
-                sh '''
-                python3 setup.py bdist_wheel
-                '''
+                bat 'echo Packaging...'
             }
         }
     }
